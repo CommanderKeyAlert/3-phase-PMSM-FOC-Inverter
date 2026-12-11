@@ -1,6 +1,5 @@
 %% 3-Phase PMSM FOC Inverter - Parameter Initialization Script
-% Run this script BEFORE opening or running your Simulink (.slx) model.
-% It loads all motor, inverter, and PI controller variables into the MATLAB Workspace.
+% Loads all motor, inverter, and PI controller variables into the MATLAB Workspace.
 
 clear; clc;
 
