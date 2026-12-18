@@ -1,5 +1,4 @@
 %% 3-Phase PMSM FOC Inverter - Parameter Initialization Script
-% Loads all motor, inverter, and PI controller variables into the MATLAB Workspace.
 
 clear; clc;
 
